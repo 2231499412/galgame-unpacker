@@ -23,9 +23,9 @@ Windows 随附的精简 Java 运行时报告为 Eclipse Adoptium Temurin 21.0.13
 
 ## 发布材料
 
-各平台 Release 除安装包与 SHA256SUMS.txt，还提供对应的 ThirdPartyNotices ZIP。
+电脑与安卓在同一个 Release 的 Assets 提供安装包、SHA256SUMS.txt、ThirdPartyNotices.zip 和 ThirdPartySources.zip。正常使用只需对应的 EXE 或 APK，其余为许可、源码和校验材料。
 
-Android 的 7-Zip 引擎源码/构建材料单独作为第三方源码附件提供。该源码公开仅限对应第三方引擎及其构建胶水，不代表公开本应用源码。Windows 引擎为未修改的上游命令行程序，其对应版本来源与许可见附件。
+ThirdPartySources.zip 包含 Windows 7-Zip 26.06 对应源码、Android 7-Zip 25.01 对应源码与引擎构建材料，以及随附 Temurin OpenJDK 运行时的对应版本源码。运行时模块清单及复建说明见附件内 BUILD_AND_SOURCES.md，原始上游元数据见许可包。该附件不包含本应用自有源码或签名材料。
 
 如某个第三方许可证要求额外提供对应源码、修改说明或可替换组件等，应履行相应要求；本应用闭源使用说明不能覆盖这些要求。第三方有权根据原许可证使用、修改和再发行相应组件。
 

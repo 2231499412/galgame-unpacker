@@ -2,63 +2,71 @@
 
 # galgame万能解压器（电脑/安卓）
 
-**不用一层层手动解，把文件放进来，剩下的交给它。**
+**选择文件，自动识别并处理多层压缩包。**
 
-免费使用 · 文件在本机处理 · 保留最外层原包
+支持常见压缩包、分卷、部分伪装文件，以及兼容的 ENC / LZ4 资源。
 
-[下载软件](https://github.com/2231499412/galgame-unpacker/releases) · [不会用？看这里](docs/QUICK_START.md) · [反馈问题](https://github.com/2231499412/galgame-unpacker/issues)
+免费使用 · 本地处理 · 内置常用密码 · 保留最外层原包
+
+[电脑下载](https://github.com/2231499412/galgame-unpacker/releases/download/v2026.11.23/galgame-unpacker_Windows_x64_v2.4.16.exe) · [安卓下载](https://github.com/2231499412/galgame-unpacker/releases/download/v2026.11.23/galgame-unpacker_Android_arm64_v1.4.13.apk) · [使用说明](docs/QUICK_START.md) · [问题反馈](https://github.com/2231499412/galgame-unpacker/issues)
 
 </div>
 
-## 先下载
+## 下载
 
-> **安装包准备中，暂时还不能下载。** 整理好后会放到上面的“下载软件”里。
+| 设备 | 安装包 | 使用方式 |
+| --- | --- | --- |
+| Windows 64 位电脑 | **[下载 EXE · v2.4.16](https://github.com/2231499412/galgame-unpacker/releases/download/v2026.11.23/galgame-unpacker_Windows_x64_v2.4.16.exe)** | 单文件，双击打开 |
+| Android 8.0 及以上 ARM64 手机 | **[下载 APK · v1.4.13](https://github.com/2231499412/galgame-unpacker/releases/download/v2026.11.23/galgame-unpacker_Android_arm64_v1.4.13.apk)** | 下载后安装 |
 
-| 你用什么设备？ | 下载哪个？ |
-| --- | --- |
-| 电脑 | Windows 版 EXE，下载后双击打开 |
-| 安卓手机 | Android 版 APK，下载后安装 |
+两个安装包都在[同一个版本页面的 Assets](https://github.com/2231499412/galgame-unpacker/releases/tag/v2026.11.23) 中，按设备选择即可。Code → Download ZIP 和 Source code 下载的是仓库文档。
 
-**别点绿色 Code 里的 Download ZIP，那个不是软件。** 不知道怎么下载，可以看[下载步骤](docs/DOWNLOAD.md)。
+## 能处理什么
 
-## 怎么用？
+- **常见压缩包**：ZIP、RAR、7z，以及常见分卷压缩包。
+- **多层包装**：自动继续处理可识别的内层压缩包，尽量保留最终游戏目录结构。
+- **部分伪装文件**：可识别部分改成 MP4、FLV、图片等后缀的压缩内容，无需先手动改名。
+- **ENC / LZ4**：支持兼容的 S.S.E. ENC、LZ4、TAR.LZ4 内容。
+- **密码匹配**：自动尝试内置常用密码，也可以添加发布者提供的密码。
 
-1. **先下载完整文件**，再打开软件选择文件。电脑也可以直接把文件拖进窗口。
-2. **按界面开始解压**。支持的内层压缩包会继续处理；提示缺密码时，把发布者给的密码填进去重试。
-3. **完成后打开结果**。默认放在 **game** 文件夹，保存位置可以在设置里改。
+软件按实际内容识别格式，普通视频和图片不能解压；也不会破解未知密码。ENC、PACK 和伪装分卷存在不同做法，两端的支持细节见[兼容说明](docs/COMPATIBILITY.md)。
 
-**分卷包记得全部下载、放在一起。** 手机可以一次全选；选不全就点“选择文件夹”。
+## 怎么用
 
-## 能解什么？
+1. **下载完整文件**。分卷要全部下载，放在同一个文件夹，保留原文件名。
+2. **选择文件**。电脑可以直接拖入窗口；手机可选择文件，分卷选不全时使用“选择文件夹”。
+3. **查看结果**。完成后打开解压结果，默认保存到 **game** 文件夹，也可以自行设置位置。
 
-- 常见的 **ZIP、RAR、7z**，以及分卷包、一层套一层的压缩包。
-- 支持的 **S.S.E. ENC、LZ4 / TAR.LZ4** 资源。
-- **部分改成 MP4、FLV、图片后缀的压缩文件**，不用先手动改回来。
+需要额外密码时，在设置中输入后点“添加”或按回车/完成键。密码会显示为标签，点 × 可删除。首页可直接查看保存位置和密码状态。
 
-普通视频不能拿来解压，特殊格式也不保证都能处理。内置了常用密码，也能自己添加；**不破解未知密码**。[查看具体支持范围](docs/COMPATIBILITY.md)
+最外层原包和分卷会保留；成功核验后会按规则清理中间包。处理过程中请勿手动删除工作文件。
 
-## 电脑上长这样
+## 界面预览
 
-![电脑端：解压完成后，点击右下角“解压结果”](assets/windows-home.png)
+**电脑端**
 
-## 手机上长这样
+![电脑端解压界面](assets/windows-home.png)
+
+**安卓端**
 
 <div align="center">
-<img src="assets/android-home.png" alt="安卓端：选择文件，完成后点击“应用内查看”" width="360">
+<img src="assets/android-home.png" alt="安卓端解压界面" width="360">
 </div>
 
-## 遇到问题？
+## 帮助与交流
 
-先看看文件有没有下完、分卷有没有缺、密码对不对。还不行就[告诉我](https://github.com/2231499412/galgame-unpacker/issues/new/choose)，带上软件版本和报错截图，我来看看。
+解压失败时，先检查文件是否完整、分卷是否齐全、密码是否正确。[常见问题](docs/FAQ.md) · [提交问题反馈](https://github.com/2231499412/galgame-unpacker/issues/new/choose)
 
-网盘的“其他应用打开”找不到软件？先下载到手机，再从软件里点“选择文件”就行。[更多常见问题](docs/FAQ.md)
+**galgame 交流群：1134723556**。两端顶部均有“galgame交流群”入口，也可以在 QQ 中搜索群号。反馈时请附上错误内容或截图，并遮住个人信息。
 
-## 支持一下
+## 支持作者
 
-用着顺手的话，可以点个 **Star ⭐**，或者在软件里点“赞赏作者”，**随心给予一点鼓励**。不赞赏也能正常用，有问题愿意反馈就很感谢了。
+觉得好用的话，帮忙点个 **Star** 吧！作者跪谢！
+
+也可以在软件内打开“赞赏作者”，随心给予一点鼓励。所有现有功能均可免费使用。
 
 ---
 
-目前闭源，这里放介绍、下载和问题反馈，不公开应用源码。软件里暂时还可能显示“解压工坊”或“一键解压工具”，都是这个工具。
+目前闭源，此仓库用于产品介绍、版本下载和问题反馈。电脑软件显示为“一键解压工具”，安卓软件显示为“解压工坊”。随附第三方组件继续适用各自许可证。
 
-[更新了什么](CHANGELOG.md) · [隐私说明](docs/PRIVACY.md) · [使用约定](LICENSE.txt) · [第三方组件](docs/THIRD_PARTY_NOTICES.md) · [安全问题反馈](SECURITY.md)
+[下载与安装](docs/DOWNLOAD.md) · [更新记录](CHANGELOG.md) · [隐私说明](docs/PRIVACY.md) · [使用约定](LICENSE.txt) · [第三方组件](docs/THIRD_PARTY_NOTICES.md) · [安全问题反馈](SECURITY.md)
