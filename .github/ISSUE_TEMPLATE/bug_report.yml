@@ -1,10 +1,10 @@
 name: 问题反馈
-description: 解压失败、分卷导入、界面或权限问题
+description: 解不开、选不到文件，或者哪里用着不对劲
 title: "[问题] "
 body:
   - type: markdown
     attributes:
-      value: "请先看常见问题。不要公开密码、私人路径、完整游戏或个人文件。"
+      value: "简单说说哪里出问题就好，能带报错截图更好。记得遮住个人信息，不要发密码和完整游戏文件。"
   - type: dropdown
     id: platform
     attributes:
@@ -31,17 +31,17 @@ body:
   - type: textarea
     id: steps
     attributes:
-      label: 复现步骤、预期与实际结果
+      label: 怎么操作的？哪里不对？
     validations:
       required: true
   - type: textarea
     id: archive
     attributes:
-      label: 文件类型与分卷情况
+      label: 选的是什么文件？（选填）
       placeholder: "后缀、大小、分卷数、实际收到几卷；示例名称即可，不要填密码。"
   - type: textarea
     id: logs
     attributes:
-      label: 脱敏日志或截图
+      label: 报错内容（选填）
       description: "删除用户名、私人路径、密码，保留错误和发生顺序。"
       render: text
