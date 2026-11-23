@@ -1,0 +1,47 @@
+name: 问题反馈
+description: 解压失败、分卷导入、界面或权限问题
+title: "[问题] "
+body:
+  - type: markdown
+    attributes:
+      value: "请先看常见问题。不要公开密码、私人路径、完整游戏或个人文件。"
+  - type: dropdown
+    id: platform
+    attributes:
+      label: 平台
+      options:
+        - Windows
+        - Android
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: 软件版本
+      placeholder: "例如 Windows 2.4.11 / Android 1.4.10"
+    validations:
+      required: true
+  - type: input
+    id: system
+    attributes:
+      label: 系统与设备
+      placeholder: "例如 Windows 11 x64；手机品牌型号与 Android 版本"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤、预期与实际结果
+    validations:
+      required: true
+  - type: textarea
+    id: archive
+    attributes:
+      label: 文件类型与分卷情况
+      placeholder: "后缀、大小、分卷数、实际收到几卷；示例名称即可，不要填密码。"
+  - type: textarea
+    id: logs
+    attributes:
+      label: 脱敏日志或截图
+      description: "删除用户名、私人路径、密码，保留错误和发生顺序。"
+      render: text
