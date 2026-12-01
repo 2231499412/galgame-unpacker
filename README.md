@@ -10,7 +10,7 @@
 
 免费使用 · 本地处理 · 内置常用密码 · 保留最外层原包
 
-[电脑下载](https://github.com/2231499412/galgame-unpacker/releases/download/v2.4.19/galgame-unpacker_Windows_x64_v2.4.19.exe) · [安卓下载](https://github.com/2231499412/galgame-unpacker/releases/download/v2.4.19/galgame-unpacker_Android_arm64_v1.4.15.apk) · [使用说明](docs/QUICK_START.md) · [问题反馈](https://github.com/2231499412/galgame-unpacker/issues)
+[电脑下载](https://github.com/2231499412/galgame-unpacker/releases/download/v2.4.19/galgame-unpacker_Windows_x64_v2.4.22.exe) · [安卓下载](https://github.com/2231499412/galgame-unpacker/releases/download/v2.4.19/galgame-unpacker_Android_arm64_v1.4.16.apk) · [使用说明](docs/QUICK_START.md) · [问题反馈](https://github.com/2231499412/galgame-unpacker/issues)
 
 </div>
 
@@ -18,8 +18,8 @@
 
 | 设备 | 安装包 | 使用方式 |
 | --- | --- | --- |
-| Windows 64 位电脑 | **[下载 EXE · v2.4.19](https://github.com/2231499412/galgame-unpacker/releases/download/v2.4.19/galgame-unpacker_Windows_x64_v2.4.19.exe)** | 单文件，双击打开 |
-| Android 8.0 及以上 ARM64 手机 | **[下载 APK · v1.4.15](https://github.com/2231499412/galgame-unpacker/releases/download/v2.4.19/galgame-unpacker_Android_arm64_v1.4.15.apk)** | 下载后安装 |
+| Windows 64 位电脑 | **[下载 EXE · v2.4.22](https://github.com/2231499412/galgame-unpacker/releases/download/v2.4.19/galgame-unpacker_Windows_x64_v2.4.22.exe)** | 单文件，双击打开 |
+| Android 8.0 及以上 ARM64 手机 | **[下载 APK · v1.4.16](https://github.com/2231499412/galgame-unpacker/releases/download/v2.4.19/galgame-unpacker_Android_arm64_v1.4.16.apk)** | 下载后安装 |
 
 两个安装包都在[发布页的 Assets](https://github.com/2231499412/galgame-unpacker/releases) 中，按设备选择即可。Code → Download ZIP 和 Source code 下载的是仓库文档。
 
