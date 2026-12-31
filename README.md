@@ -10,7 +10,7 @@
 
 免费使用 · 本地处理 · 内置常用密码 · 保留最外层原包
 
-[电脑下载](https://github.com/2231499412/galgame-unpacker/releases/download/v2.5.2-v1.4.18/galgame-unpacker_Windows_x64_v2.5.2.exe) · [安卓下载](https://github.com/2231499412/galgame-unpacker/releases/download/v2.5.2-v1.4.18/galgame-unpacker_Android_arm64_v1.4.18.apk) · [使用说明](docs/QUICK_START.md) · [问题反馈](https://github.com/2231499412/galgame-unpacker/issues)
+[电脑下载](https://github.com/2231499412/galgame-unpacker/releases/download/v2.5.2-v1.4.19/galgame-unpacker_Windows_x64_v2.5.2.exe) · [安卓下载](https://github.com/2231499412/galgame-unpacker/releases/download/v2.5.2-v1.4.19/galgame-unpacker_Android_arm64_v1.4.19.apk) · [使用说明](docs/QUICK_START.md) · [问题反馈](https://github.com/2231499412/galgame-unpacker/issues)
 
 </div>
 
@@ -18,8 +18,8 @@
 
 | 设备 | 安装包 | 使用方式 |
 | --- | --- | --- |
-| Windows 64 位电脑 | **[下载 EXE · v2.5.2](https://github.com/2231499412/galgame-unpacker/releases/download/v2.5.2-v1.4.18/galgame-unpacker_Windows_x64_v2.5.2.exe)** | 单文件，双击打开 |
-| Android 8.0 及以上 ARM64 手机 | **[下载 APK · v1.4.18](https://github.com/2231499412/galgame-unpacker/releases/download/v2.5.2-v1.4.18/galgame-unpacker_Android_arm64_v1.4.18.apk)** | 下载后安装 |
+| Windows 64 位电脑 | **[下载 EXE · v2.5.2](https://github.com/2231499412/galgame-unpacker/releases/download/v2.5.2-v1.4.19/galgame-unpacker_Windows_x64_v2.5.2.exe)** | 单文件，双击打开 |
+| Android 8.0 及以上 ARM64 手机 | **[下载 APK · v1.4.19](https://github.com/2231499412/galgame-unpacker/releases/download/v2.5.2-v1.4.19/galgame-unpacker_Android_arm64_v1.4.19.apk)** | 下载后安装 |
 
 两个安装包都在[发布页的 Assets](https://github.com/2231499412/galgame-unpacker/releases) 中，按设备选择即可。Code → Download ZIP 和 Source code 下载的是仓库文档。
 
@@ -69,6 +69,6 @@
 
 ---
 
-Android 源码与构建文件见[源码与构建仓库](https://github.com/acg177800xyz/galgame-unpacker)；本仓库用于产品介绍、版本下载和问题反馈。电脑软件显示为“一键解压工具”，安卓软件显示为“解压工坊”。随附第三方组件继续适用各自许可证。
+本仓库用于产品介绍、版本下载和问题反馈。电脑软件显示为“一键解压工具”，安卓软件显示为“解压工坊”。随附第三方组件继续适用各自许可证。
 
 [下载与安装](docs/DOWNLOAD.md) · [更新记录](CHANGELOG.md) · [隐私说明](docs/PRIVACY.md) · [使用约定](LICENSE.txt) · [第三方组件](docs/THIRD_PARTY_NOTICES.md) · [安全问题反馈](SECURITY.md)
